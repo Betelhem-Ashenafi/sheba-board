@@ -26,6 +26,7 @@ require('./routes/activityLog.routes')(app);
 require('./routes/user.routes')(app);
 require('./routes/attachment.routes')(app);
 require('./routes/rule.routes')(app);
+require('./routes/analytics.routes')(app);
 
 const PORT = process.env.PORT || 8082;
 
