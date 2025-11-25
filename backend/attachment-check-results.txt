@@ -1,0 +1,51 @@
+Found 4 attachments in the database:
+[
+  {
+    "id": 1,
+    "filename": "1763987516348-NotebookLM Mind Map.png",
+    "originalName": "NotebookLM Mind Map.png",
+    "path": "/uploads/1763987516348-NotebookLM Mind Map.png",
+    "mimetype": "image/png",
+    "size": 1753873,
+    "createdAt": "2025-11-24T12:31:56.381Z",
+    "updatedAt": "2025-11-24T12:31:56.381Z",
+    "taskId": 5,
+    "userId": 1
+  },
+  {
+    "id": 3,
+    "filename": "1764077768053-Black and White Minimalist Startup Pitch Deck Presentation.pdf",
+    "originalName": "Black and White Minimalist Startup Pitch Deck Presentation.pdf",
+    "path": "/uploads/1764077768053-Black and White Minimalist Startup Pitch Deck Presentation.pdf",
+    "mimetype": "application/pdf",
+    "size": 16068074,
+    "createdAt": "2025-11-25T13:36:08.361Z",
+    "updatedAt": "2025-11-25T13:36:08.361Z",
+    "taskId": 13,
+    "userId": 5
+  },
+  {
+    "id": 4,
+    "filename": "1764078213384-BETELHEM-ASHENAFI-D.CV.pdf",
+    "originalName": "BETELHEM-ASHENAFI-D.CV.pdf",
+    "path": "/uploads/1764078213384-BETELHEM-ASHENAFI-D.CV.pdf",
+    "mimetype": "application/pdf",
+    "size": 73702,
+    "createdAt": "2025-11-25T13:43:33.387Z",
+    "updatedAt": "2025-11-25T13:43:33.387Z",
+    "taskId": 13,
+    "userId": 5
+  },
+  {
+    "id": 5,
+    "filename": "1764078394342-189f5f54511b1eaec38c18845b95612b13a60a5f08b58bd45888931f50cd7c6d",
+    "originalName": "189f5f54511b1eaec38c18845b95612b13a60a5f08b58bd45888931f50cd7c6d",
+    "path": "/uploads/1764078394342-189f5f54511b1eaec38c18845b95612b13a60a5f08b58bd45888931f50cd7c6d",
+    "mimetype": "application/octet-stream",
+    "size": 2660325,
+    "createdAt": "2025-11-25T13:46:34.397Z",
+    "updatedAt": "2025-11-25T13:46:34.397Z",
+    "taskId": 11,
+    "userId": 5
+  }
+]
